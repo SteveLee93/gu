@@ -1,0 +1,33 @@
+# Python / Virtualenv / Caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local user config, credentials, browser profile, and runtime database
+config.json
+data/
+
+# Live packet captures & logs
+captures/
+*.pcap
+*.pcapng
+*.jsonl
+*.log
+
+# Extracted / decrypted game client assets & binary analysis dumps
+Gersang_exe_Binary_Analysis/
+Gersang_GTS_Decrypted_TXT_CSV/
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

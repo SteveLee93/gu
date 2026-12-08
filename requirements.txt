@@ -1,0 +1,19 @@
+# Gersang Packet Utility - Dependencies
+# Python 3.11+ / Windows 10, 11 (Npcap in WinPcap API-compatible mode required)
+
+# Packet capture & PCAP read/write
+scapy>=2.5.0
+
+# Overlay GUI (Step 3)
+PyQt6>=6.6.0
+# Built-in Gersang web login & game launch view (접속 · 패치 탭)
+PyQt6-WebEngine>=6.6.0
+
+# Process network connection inspection (Step 4)
+psutil>=5.9.8
+
+# Packaging (optional)
+# pyinstaller>=6.3.0
+
+# Testing
+pytest>=8.0.0
